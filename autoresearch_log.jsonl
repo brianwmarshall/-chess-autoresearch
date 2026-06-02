@@ -1,0 +1,7 @@
+{"experiment": 1, "timestamp": "2026-05-27T08:07:17.454966", "description": "cp ~/Downloads/engine.py ~/Downloads/torchchess-elo800-main/engine.py", "elo_before": 1423.0, "elo_after": 1423.0, "delta": 0.0, "kept": false}
+{"experiment": 1, "description": "sed -i '' 's/games.*=.*10/games = 4/' ~/Downloads/chess_eval.py && cp ~/Downloads/engine.py ~/Downloads/torchchess-elo800-main/engine.py && python3 ~/Downloads/autoresearch_loop.pyquit", "elo_before": 1389.5, "elo_after": 1389.5, "delta": 0.0, "kept": false, "timestamp": "2026-05-27T22:50:36.185476"}
+{"experiment": 2, "description": "cp ~/Downloads/engine.py ~/Downloads/torchchess-elo800-main/engine.py && python3 ~/Downloads/autoresearch_loop.py", "elo_before": 1389.5, "elo_after": 1405.5, "delta": 16.0, "kept": true, "timestamp": "2026-05-27T22:52:49.726162"}
+{"experiment": 1, "description": "depth 2 with 8 candidate moves faster search", "elo_before": 1389.5, "elo_after": 1389.5, "delta": 0.0, "kept": false, "timestamp": "2026-05-28T10:26:09.975435"}
+{"experiment": 1, "description": "", "elo_before": 1389.5, "elo_after": 1389.5, "delta": 0.0, "kept": false, "timestamp": "2026-05-28T11:59:30.507335"}
+{"experiment": 1, "description": "tactical filter", "elo_before": 1389.5, "elo_after": 1389.5, "delta": 0.0, "kept": false, "timestamp": "2026-05-28T12:06:07.676804"}
+{"experiment": 2, "description": "tactical filter", "elo_before": 1389.5, "elo_after": 1389.5, "delta": 0.0, "kept": false, "timestamp": "2026-05-28T12:12:41.637796"}

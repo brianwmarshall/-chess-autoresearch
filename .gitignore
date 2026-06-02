@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Generated outputs
+elo_progress.html
+engine_backup.py
+
+# macOS
+.DS_Store
